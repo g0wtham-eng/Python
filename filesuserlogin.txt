@@ -1,0 +1,15 @@
+import filesinpython
+username=input("Enter the name :")
+password=input("Enter the password")
+if filesinpython.creds(username,password):
+    print("Login is sucessfull")
+    a=input("If you want to check the balance or not (yes/no):")
+    if a=='yes':
+        print("Balance:",filesinpython.balance[username])
+    b=input("If you want to with draw your money or not (yes/no):")
+    if b=='yes':
+        c=int(input("Enter the money "))
+        d=int(filesinpython.balance[usename])-c
+        print(d)
+else:
+    print("Login is unsucessfull")

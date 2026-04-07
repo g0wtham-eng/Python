@@ -1,0 +1,208 @@
+print("1.Create a list of integers from 1 to 10 and print it")
+l=[1,2,3,4,6,7,8,9,10]
+print(l)
+
+print("2.Get the second item from the list list = [10, 20, 30, 40].")
+list = [10, 20, 30, 40]
+print(list[1])
+
+print("3.Access the first and last items from list = [10, 20, 30, 40, 50]")
+list = [10, 20, 30, 40, 50]
+print(list[0],list[4])
+
+print("4.Get the first 3 elements from list = [10, 20, 30, 40, 50].")
+list = [10, 20, 30, 40, 50]
+print(list[:3])
+
+print("5.Add the number 15 to the list list = [1, 2, 3, 4, 5].")
+list = [1, 2, 3, 4, 5]
+list.append(15)
+print(list)
+
+print("6.Remove the number 4 from the list list = [1, 2, 3, 4, 5].")
+list = [1, 2, 3, 4, 5]
+del list[3]
+print(list)
+
+print("7.Insert the number 25 at index 2 in list = [10, 20, 30, 40, 50]")
+list = [10, 20, 30, 40, 50]
+list.insert(2,25)
+print(list)
+
+print("8.Merge two lists: list1 = [1, 2, 3] and list2 = [4, 5, 6]")
+list1 = [1, 2, 3]
+list2 = [4, 5, 6]
+list1.extend(list2)
+print(list1)
+
+print("9.Pop the last element from the list list = [10, 20, 30, 40, 50]")
+list = [10, 20, 30, 40, 50]
+list.pop(4)
+print(list)
+
+print("10.Find the length of list = [1, 2, 3, 4, 5]")
+list = [1, 2, 3, 4, 5]
+print(len(list))
+
+print("11.Check if the number 30 is in the list list = [10, 20, 30, 40, 50]")
+list = [10, 20, 30, 40, 50]
+print(30 in list)
+
+print("12.Sort the list list = [5, 3, 8, 6, 2, 7] in ascending order.")
+list = [5, 3, 8, 6, 2, 7]
+list.sort()
+print(list)
+
+print("13.Reverse the list list = [1, 2, 3, 4, 5]")
+list = [1, 2, 3, 4, 5]
+print(list[::-1])
+
+print("14.Count the occurrences of the number 2 in list = [1, 2, 2, 3, 4, 2]")
+list = [1, 2, 2, 3, 4, 2]
+print(list.count(2))
+
+print("15.Find the index of the first occurrence of 30 in list = [10, 20, 30, 40, 50]")
+list = [10, 20, 30, 40, 50]
+print(list.index(30))
+
+print("16.Convert the string “hello” to a list of characters.")
+str="hello"
+print(str.split())
+
+print("17.Create a list of squares of numbers from 1 to 5.")
+l1=[]
+for i in range(1,6):
+   l1.append(i*i)
+print(l1)
+
+print("18.Find the maximum and minimum values in a list.")
+list=[1,2,3,4,5]
+print("maximum is",max(list))
+print("minimum is",min(list))
+
+print("19.Extend list1 = [1, 2] by appending elements from list2 = [3, 4, 5].")
+list1 = [1, 2]
+list2 = [3, 4, 5]
+list1.extend(list2)
+print(list1)
+
+print("20.Remove duplicates from list = [1, 2, 3, 2, 4, 5, 5].")
+list = [1, 2, 3, 2, 4, 5, 5]
+l=[]
+for i in list:
+  if i not in l:
+      l.append(i)
+print(l)
+
+print("21.Check if list = [1, 2, 3, 2, 1] is a palindrome.")
+list = [1, 2, 3, 2, 1]
+if list ==list[::-1]:
+   print("it is a palindrome")
+else:
+   print("it is not a palindrome")
+
+print("22.Create a list from the digits of the number 12345.")
+n=12345
+list=[]
+while n>0:
+  num=n%10
+  list.insert(0,num)
+  n//=10
+print(list)
+
+print("1.Print numbers from 1 to 10 using a for loop. ")
+for i in range(1,10+1):
+    print(i)
+
+print("2.Use a while loop to print numbers from 1 to 5. ")
+i=1
+while(i<=5):
+    print(i)
+    i=i+1
+
+print("3.Print all even numbers from 1 to 20 using a for loop. ")
+for i in range(1,21):
+    if(i%2==0):
+        print(i)
+
+print("4.Find the sum of numbers from 1 to 10 using a for loop. ")
+sum=0
+for i in range(1,11):
+    sum+=i
+print(sum)
+print("5.Use a while loop to sum all numbers from 1 to 10. ")
+i=1
+sum=0
+while(i<=10):
+    sum+=i
+    i+=1 
+print(sum)
+print("6.Use a while loop to count down from 10 to 1. ")
+i=10
+count=0
+while(i>0):
+     count+=1
+     i-=1
+print(count)
+print("7.Given text = 'Hello, World!', count the number of vowels. ")
+a="Hello World!"8074
+vowels=0
+vowelsaer="aAeEiIoOuU"
+for char in a:
+      if char in vowelsaer:
+         vowels+=1
+print("total vowels are",vowels)
+
+print("8.Use a for loop to calculate the factorial of a number. ")
+n=eval(input("enter a number"))
+f=1
+for i in range (2,n+1):
+    f*=i
+print("factorial is",f)
+
+print("9.Check if a number is prime using a for loop. ")
+n=eval(input("enter a number"))
+c=0
+for i in range (1,n+1):
+   if n%i==0:
+        c+=1
+if c==2:
+    print("prime number")
+else:
+  print("not prime number")
+
+print("10.Print a list of squares of numbers from 1 to 5 using a for loop. ")
+for i in range (1,6):
+       print(i*i)
+print("11.Given my_list = [10, 20, 30, 40], print each element. ")
+my_list = [10, 20, 30, 40]
+for i in my_list:
+       print(i)
+print("12.Given my_list = [10, 20, 4, 45, 99], find the largest number. ")
+n = [10, 20, 4, 45, 99]
+l=n[0]
+for i in n:
+    if i>l :
+       l=i
+print("largest no is",l)
+print("13.Given my_list = [10, 20, 4, 45, 99], find the second largest number. ")
+n = [10, 20, 4, 45, 99]
+l=n[0]
+s=l
+for i in n:
+    if i>l :
+        s=l
+        l=i
+    elif i>s:
+        s=i
+print("largest no is",s)
+print("14.Given my_list = [1, 2, 3, 4, 5], print the list in reverse order. ")
+my_list = [1, 2, 3, 4, 5]
+a=len(my_list)
+for i in range (a,0,-1):
+   print(i)
+print("15.Print the multiplication table of a number using a for loop.")
+for i in range (2,3):
+     for j in range(1,11):
+          print(i,"X",j,"=",i*j)
+
